@@ -1,0 +1,5 @@
+__pycache__
+.venv
+data/hard_negative
+data/hey_alfred
+data/negative
